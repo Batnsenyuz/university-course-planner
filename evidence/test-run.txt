@@ -1,0 +1,17 @@
+PASS T01 Empty curriculum has an empty order
+PASS T02 Dataset has 25 courses and 44 relationships
+PASS T03 Direct prerequisites and eligibility use normalized course codes
+PASS T04 Duplicate and unknown inputs are rejected
+PASS T05 Every edge points forward in each generated order
+PASS T06 Both methods reject a cycle and DirectedCycle reports a closed path
+PASS T07 Removing the back edge restores a DAG
+PASS T08 Removing a course removes its incident edges
+PASS T09 Self-prerequisite is reported as a cycle
+
+V,E,DFS_median_us,Kahn_median_us
+25,44,8.833,2.000
+100,194,13.916,6.584
+250,494,28.250,18.250
+500,994,54.666,33.417
+1000,1994,98.833,25.709
+2000,3994,162.000,40.208
