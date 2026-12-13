@@ -2,7 +2,7 @@
 
 Course: Data Structures  
 Student: Batın Şenyüz  
-Student ID: 1006834
+Student ID: ########
 Repository: https://github.com/Batnsenyuz/university-course-planner
 
 This Java console application manages courses and prerequisite relationships. It can list direct prerequisites, identify eligible courses, produce valid completion orders, and report a specific cycle when a completion order is impossible.
